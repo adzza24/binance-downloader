@@ -1,13 +1,13 @@
 {
   "artifact_name": "live-market-snapshot",
-  "artifact_id": 16289252798,
-  "artifact_digest": "deb18131954768372ff1fb791ebe44b560f8fec33ba61f579668e1532dc55de9",
-  "workflow_run_id": 48313574018,
+  "artifact_id": 16366476578,
+  "artifact_digest": "2d136cf56c567f24979c2bf29f1e5c04a5afbd7d4fbe8db9b29282641cb55596",
+  "workflow_run_id": 48472346742,
   "workflow_run_attempt": 1,
   "head_sha": "d838890e296a63f98c2062223be08e9611950521",
   "trigger_value": "2026-09-22T10:06:30Z",
-  "snapshot_generated_at": "2026-12-09T13:34:40.993033+00:00",
+  "snapshot_generated_at": "2026-12-10T04:31:53.238034+00:00",
   "snapshot_schema_version": "2",
   "pipeline_status": "OK",
-  "published_at": "2026-12-09T13:34:42.471007+00:00"
+  "published_at": "2026-12-10T04:31:54.193842+00:00"
 }
